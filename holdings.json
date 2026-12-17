@@ -319,6 +319,22 @@
     "CLS": {
       "entry_price": 230.19000244140625,
       "entry_date": "2026-12-03"
+    },
+    "ORCL": {
+      "entry_price": 112.41999816894531,
+      "entry_date": "2026-12-16"
+    },
+    "COIN": {
+      "entry_price": 86.56999969482422,
+      "entry_date": "2026-12-16"
+    },
+    "UAL": {
+      "entry_price": 104.75,
+      "entry_date": "2026-12-16"
+    },
+    "SNPS": {
+      "entry_price": 451.1199951171875,
+      "entry_date": "2026-12-16"
     }
   },
   "trade_log": [
@@ -401,7 +417,7 @@
       "held_days": 52
     }
   ],
-  "last_run": "2026-12-10 15:12 EST",
+  "last_run": "2026-12-17 15:02 EST",
   "seen_tickers": [
     "AAPL",
     "ABBV",
