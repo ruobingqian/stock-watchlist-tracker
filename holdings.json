@@ -359,6 +359,46 @@
     "IREN": {
       "entry_price": 13.5,
       "entry_date": "2026-12-21"
+    },
+    "NVDA": {
+      "entry_price": 140.80999755859375,
+      "entry_date": "2026-12-23"
+    },
+    "SMCI": {
+      "entry_price": 27.399999618530273,
+      "entry_date": "2026-12-23"
+    },
+    "TSM": {
+      "entry_price": 349.8500061035156,
+      "entry_date": "2026-12-23"
+    },
+    "QCOM": {
+      "entry_price": 164.19000244140625,
+      "entry_date": "2026-12-23"
+    },
+    "BA": {
+      "entry_price": 161.19000244140625,
+      "entry_date": "2026-12-23"
+    },
+    "LULU": {
+      "entry_price": 95.47000122070312,
+      "entry_date": "2026-12-23"
+    },
+    "FAST": {
+      "entry_price": 52.060001373291016,
+      "entry_date": "2026-12-23"
+    },
+    "INTU": {
+      "entry_price": 279.0,
+      "entry_date": "2026-12-23"
+    },
+    "TXN": {
+      "entry_price": 293.70001220703125,
+      "entry_date": "2026-12-23"
+    },
+    "VRTX": {
+      "entry_price": 522.3099975585938,
+      "entry_date": "2026-12-23"
     }
   },
   "trade_log": [
@@ -441,7 +481,7 @@
       "held_days": 52
     }
   ],
-  "last_run": "2026-12-23 15:02 EST",
+  "last_run": "2026-12-24 15:02 EST",
   "seen_tickers": [
     "AAPL",
     "ABBV",
